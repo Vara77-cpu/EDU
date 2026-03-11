@@ -1,0 +1,143 @@
+{
+  "timestamp": "2026-03-11T04:53:47.033979",
+  "total_tests": 27,
+  "passed_tests": 27,
+  "success_rate": 100.0,
+  "test_details": [
+    {
+      "test": "Root API Endpoint",
+      "success": true,
+      "details": ""
+    },
+    {
+      "test": "Seed Initial Data",
+      "success": true,
+      "details": ""
+    },
+    {
+      "test": "User Registration",
+      "success": true,
+      "details": ""
+    },
+    {
+      "test": "Registration for Login Test",
+      "success": true,
+      "details": ""
+    },
+    {
+      "test": "User Login",
+      "success": true,
+      "details": ""
+    },
+    {
+      "test": "Get User Profile",
+      "success": true,
+      "details": ""
+    },
+    {
+      "test": "Update User Mode",
+      "success": true,
+      "details": ""
+    },
+    {
+      "test": "Get All Courses",
+      "success": true,
+      "details": ""
+    },
+    {
+      "test": "Get Kids Courses",
+      "success": true,
+      "details": ""
+    },
+    {
+      "test": "Get Math Courses",
+      "success": true,
+      "details": ""
+    },
+    {
+      "test": "Get Courses for Detail Test",
+      "success": true,
+      "details": ""
+    },
+    {
+      "test": "Get Course Detail",
+      "success": true,
+      "details": ""
+    },
+    {
+      "test": "Get All Resources",
+      "success": true,
+      "details": ""
+    },
+    {
+      "test": "Get Adult Resources",
+      "success": true,
+      "details": ""
+    },
+    {
+      "test": "Get PDF Resources",
+      "success": true,
+      "details": ""
+    },
+    {
+      "test": "Get Resources for Detail Test",
+      "success": true,
+      "details": ""
+    },
+    {
+      "test": "Get Resource Detail",
+      "success": true,
+      "details": ""
+    },
+    {
+      "test": "Get All Categories",
+      "success": true,
+      "details": ""
+    },
+    {
+      "test": "Get Kids Categories",
+      "success": true,
+      "details": ""
+    },
+    {
+      "test": "AI Chat - Kids Mode",
+      "success": true,
+      "details": ""
+    },
+    {
+      "test": "AI Chat Response Format",
+      "success": true,
+      "details": ""
+    },
+    {
+      "test": "AI Chat - Adults Mode",
+      "success": true,
+      "details": ""
+    },
+    {
+      "test": "Get Courses for Watch Test",
+      "success": true,
+      "details": ""
+    },
+    {
+      "test": "Course Watch",
+      "success": true,
+      "details": ""
+    },
+    {
+      "test": "Get Resources for Download Test",
+      "success": true,
+      "details": ""
+    },
+    {
+      "test": "Resource Download",
+      "success": true,
+      "details": ""
+    },
+    {
+      "test": "Get User Progress",
+      "success": true,
+      "details": ""
+    }
+  ]
+}

@@ -1,0 +1,133 @@
+{
+  "project_name": "EduVerse - Adaptive Learning Platform",
+  "design_philosophy": {
+    "identity": "E1: The Anti-AI Designer",
+    "core_concept": "Atmospheric Learning",
+    "description": "A chameleon platform that radically shifts its visual physics (Lighting, Typography, Layout, Weather) based on the user's life stage. It is not just a theme change; it is a dimension jump.",
+    "key_transition": "The Storm Jump - A cinematic 3D rain and thunder transition that bridges the gap between modes.",
+    "selling_point": "Emotional resonance through environmental design. Kids feel play, Adults feel focus, Professionals feel power."
+  },
+  "typography": {
+    "kids": {
+      "heading_font": "Fredoka, sans-serif",
+      "body_font": "Nunito, sans-serif",
+      "scale": "Large, bubbly, readable. Base text 18px.",
+      "install_url": "https://fonts.googleapis.com/css2?family=Fredoka:wght@400;600;700&family=Nunito:wght@400;600;700&display=swap"
+    },
+    "adults": {
+      "heading_font": "DM Serif Display, serif",
+      "body_font": "Inter, sans-serif",
+      "scale": "Balanced, academic. Base text 16px.",
+      "install_url": "https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=Inter:wght@300;400;500;600&display=swap"
+    },
+    "professionals": {
+      "heading_font": "Space Grotesk, sans-serif",
+      "body_font": "JetBrains Mono, monospace",
+      "scale": "Tight, efficient. Base text 14px.",
+      "install_url": "https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;600;700&family=JetBrains+Mono:wght@400;500&display=swap"
+    }
+  },
+  "colors": {
+    "kids": {
+      "mode_name": "Playground",
+      "background": "#FFF9C4",
+      "foreground": "#374151",
+      "primary": "#FF6B6B",
+      "secondary": "#4ECDC4",
+      "accent": "#FFE66D",
+      "card_bg": "#FFFFFF",
+      "border_radius": "1.5rem",
+      "border_width": "2px",
+      "shadow": "4px 4px 0px 0px rgba(0,0,0,0.1)"
+    },
+    "adults": {
+      "mode_name": "Campus",
+      "background": "#F2F4F6",
+      "foreground": "#1F2937",
+      "primary": "#3B82F6",
+      "secondary": "#E5E7EB",
+      "accent": "#6366F1",
+      "card_bg": "#FFFFFF",
+      "border_radius": "0.5rem",
+      "border_width": "1px",
+      "shadow": "0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -1px rgba(0, 0, 0, 0.06)"
+    },
+    "professionals": {
+      "mode_name": "Command Center",
+      "background": "#09090B",
+      "foreground": "#FAFAFA",
+      "primary": "#818CF8",
+      "secondary": "#27272A",
+      "accent": "#22D3EE",
+      "card_bg": "#18181B",
+      "border_radius": "0px",
+      "border_width": "1px",
+      "shadow": "none"
+    }
+  },
+  "weather_effects": {
+    "transition_trigger": "Mode Switch Click",
+    "visuals": {
+      "rain": "Particle system using React Three Fiber or Canvas. Vertical streaks with varying opacity.",
+      "lightning": "Full-screen white flash opacity keyframe animation (0 -> 0.8 -> 0).",
+      "thunder_sound": "Audio cue on transition.",
+      "duration": "2000ms total transition time."
+    },
+    "library": "@react-three/fiber @react-three/drei"
+  },
+  "components": {
+    "buttons": {
+      "kids": "Pill shaped, pop effect on hover, bright colors.",
+      "adults": "Rounded corners, subtle shadow, clean solid colors.",
+      "professionals": "Sharp edges, outline styles, glow effect on hover."
+    },
+    "cards": {
+      "kids": "Thick colorful borders, large images, playful icons.",
+      "adults": "Clean minimalist cards, ample whitespace, serif headings.",
+      "professionals": "Dark cards, 1px border (zinc-800), mono-spaced details."
+    },
+    "navigation": {
+      "style": "Floating dynamic island or sticky header that morphs based on mode.",
+      "mode_switcher": "Prominent toggler that looks like a 'Reality Shifter' rather than a dropdown."
+    }
+  },
+  "layout_strategies": {
+    "landing_page": {
+      "hero": "Split screen or Center focus. MUST showcase the 3D weather element.",
+      "grid": "Bento Grid for features. Use 'Tetris' mode for visual interest."
+    },
+    "dashboard": {
+      "grid": "High Density Grid. 12-column layout.",
+      "widgets": "Progress tracking, Resume/Course list, Recommended content."
+    }
+  },
+  "image_urls": {
+    "kids_hero": "https://images.unsplash.com/photo-1758612898788-38a249839c1d?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NDQ2NDN8MHwxfHNlYXJjaHwyfHxoYXBweSUyMGtpZCUyMHN0dWR5aW5nJTIwY29sb3JmdWwlMjBjYXJ0b29uJTIwc3R5bGV8ZW58MHx8fHwxNzczMjA0MDkwfDA&ixlib=rb-4.1.0&q=85",
+    "adults_hero": "https://images.unsplash.com/photo-1770235622326-fa1f885384be?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjY2NzV8MHwxfHNlYXJjaHwxfHx1bml2ZXJzaXR5JTIwc3R1ZGVudCUyMGZvY3VzZWQlMjBzdHVkeWluZyUyMGxpYnJhcnl8ZW58MHx8fHwxNzczMjA0MDkxfDA&ixlib=rb-4.1.0&q=85",
+    "pro_hero": "https://images.unsplash.com/photo-1770159116807-9b2a7bb82294?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjAzMjd8MHwxfHNlYXJjaHw0fHxwcm9mZXNzaW9uYWwlMjBkZXZlbG9wZXIlMjBjb2RpbmclMjBkYXJrJTIwbW9kZXJuJTIwb2ZmaWNlfGVufDB8fHx8MTc3MzIwNDA5Mnww&ixlib=rb-4.1.0&q=85",
+    "kids_abstract": "https://images.unsplash.com/photo-1586503452950-997923af27f9?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NDQ2NDN8MHwxfHNlYXJjaHwxfHxoYXBweSUyMGtpZCUyMHN0dWR5aW5nJTIwY29sb3JmdWwlMjBjYXJ0b29uJTIwc3R5bGV8ZW58MHx8fHwxNzczMjA0MDkwfDA&ixlib=rb-4.1.0&q=85",
+    "adults_abstract": "https://images.unsplash.com/photo-1688829388910-8c43a88d85a2?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjY2NzV8MHwxfHNlYXJjaHw0fHx1bml2ZXJzaXR5JTIwc3R1ZGVudCUyMGZvY3VzZWQlMjBzdHVkeWluZyUyMGxpYnJhcnl8ZW58MHx8fHwxNzczMjA0MDkxfDA&ixlib=rb-4.1.0&q=85",
+    "pro_abstract": "https://images.unsplash.com/photo-1753715613373-90b1ea010731?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjAzMjd8MHwxfHNlYXJjaHwxfHxwcm9mZXNzaW9uYWwlMjBkZXZlbG9wZXIlMjBjb2RpbmclMjBkYXJrJTIwbW9kZXJuJTIwb2ZmaWNlfGVufDB8fHx8MTc3MzIwNDA5Mnww&ixlib=rb-4.1.0&q=85"
+  },
+  "asset_instructions": {
+    "logos": "Use text-based logos with fonts matching the current mode.",
+    "icons": "Lucide React. Adjust stroke width: 3px (Kids), 2px (Adults), 1.5px (Pro)."
+  },
+  "universal_guidelines": [
+    "DO NOT use generic gradients. Use solid colors or mesh gradients.",
+    "DO NOT center everything. Use asymmetry.",
+    "Interactive elements must have hover states.",
+    "Use 'sonner' for toasts.",
+    "Use Shadcn UI for complex interactive components (Dialog, Sheet, Select).",
+    "For marketing sections, use raw HTML/Tailwind.",
+    "Ensure 'data-testid' is present on all interactive elements."
+  ],
+  "implementation_steps": [
+    "1. Setup ThemeProvider to handle Kids/Adults/Pro modes as CSS variables or context.",
+    "2. Create the 'WeatherTransition' component using R3F/Canvas.",
+    "3. Build the Mode Switcher (The core navigation element).",
+    "4. Implement Auth pages with mode-specific backgrounds.",
+    "5. Build Dashboard with grid layouts adapting to the mode.",
+    "6. Implement Course/Video player with paywall logic."
+  ]
+}
